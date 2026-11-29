@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf7f0">
+  <meta name="description" content="Small-batch cakes, cookies, and little moments of joy. Discover the SweetHaus menu and send an inquiry for your next celebration.">
+  <title>SweetHaus Treats — A little sweetness for every occasion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="SweetHaus Treats home"><span class="brand-mark" aria-hidden="true">S</span><span>sweet<span class="brand-light">haus</span><small>BAKED WITH A LITTLE JOY</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#menu">The menu</a><a href="#story">Our story</a><a href="#faq">Good to know</a><a class="nav-cta" href="#order">Plan something sweet <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> LITTLE BATCHES, BIG FEELINGS</p>
+        <h1>A little sweetness<br>goes a <em>long way.</em></h1>
+        <p class="hero-intro">Thoughtful, feel-good bakes for birthdays, just-because days, and all the moments in between.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#menu">Meet the menu <span aria-hidden="true">↓</span></a><a class="text-link" href="#order">Have a date in mind? <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-note"><span class="sparkle" aria-hidden="true">✳</span><span>Made to order<br><strong>and worth the wait.</strong></span></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="A beautifully decorated celebration cake with flowers">
+        <div class="hero-photo"></div><div class="hero-sticker"><span>GOOD THINGS<br>ARE BAKING</span><b aria-hidden="true">✳</b></div><div class="photo-caption">A LITTLE JOY, MADE FROM SCRATCH</div>
+      </div>
+      <div class="hero-bottom"><span>BAKED FOR THE MOMENTS THAT MATTER</span><span>✳ &nbsp; CAKES · COOKIES · CELEBRATIONS</span></div>
+    </section>
+
+    <section class="intro-band" aria-label="Our baking promise"><p>Not just dessert.<br><em>A reason to gather.</em></p><span>Every SweetHaus treat is made in small batches with care, a little creativity, and plenty of the good stuff.</span></section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">A FEW HOUSE FAVORITES</p><h2>Something for<br><em>your sweet tooth.</em></h2></div><p class="section-aside">Our menu is a starting point. Tell us what you're dreaming up and we'll make it yours.</p></div>
+      <div class="treat-grid">
+        <article class="treat-card"><div class="treat-image image-cake" role="img" aria-label="Layered celebration cake"></div><div class="treat-meta"><span>01 / THE CENTERPIECE</span><span>✳</span></div><h3>Celebration cakes</h3><p>Soft layers, lovely finishes, and a flavor combination that feels like you.</p></article>
+        <article class="treat-card"><div class="treat-image image-cookies" role="img" aria-label="Freshly baked cookies"></div><div class="treat-meta"><span>02 / THE CROWD-PLEASER</span><span>✳</span></div><h3>Cookies &amp; bars</h3><p>Golden edges, soft centers, and the kind of treat that disappears first.</p></article>
+        <article class="treat-card"><div class="treat-image image-cupcakes" role="img" aria-label="Decorated cupcakes"></div><div class="treat-meta"><span>03 / THE LITTLE JOY</span><span>✳</span></div><h3>Cupcakes &amp; minis</h3><p>Personal-sized sweetness, ready to share—or very much not share.</p></article>
+      </div>
+      <p class="menu-footnote">Flavors and availability vary. Send an inquiry to talk through your date, ideas, and details.</p>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image" role="img" aria-label="A baker preparing a fresh batch of baked treats"><span>MADE WITH CARE, ALWAYS</span></div>
+      <div class="story-copy"><p class="eyebrow">A NOTE FROM THE HAUS</p><h2>Good baking<br>is a kind of <em>love language.</em></h2><p>SweetHaus is here for the happy chaos of a birthday table, the thoughtful little thank-you, and the Tuesday that could use a treat. We believe the best bakes feel personal—made with care, shared generously, and remembered long after the last crumb.</p><p>Have an idea? We would love to hear it.</p><a class="text-link" href="#order">Let's make something special <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="order-section section-pad" id="order">
+      <div class="order-intro"><p class="eyebrow">TELL US WHAT YOU'RE CELEBRATING</p><h2>Let's make it<br><em>a little sweeter.</em></h2><p>Share a few details and we'll be in touch to talk through your idea. Sending an inquiry doesn't lock anything in.</p><div class="order-aside"><span aria-hidden="true">✳</span><p>More details are always welcome—favorite flavors, colors, inspiration, or a note about the occasion.</p></div></div>
+      <form class="inquiry-form" name="order-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+        <input type="hidden" name="form-name" value="order-inquiry">
+        <p class="honeypot"><label>Leave this field empty: <input name="bot-field"></label></p>
+        <div class="form-row"><label for="name">Your name <span>*</span><input id="name" name="name" autocomplete="name" required></label><label for="email">Email address <span>*</span><input id="email" name="email" type="email" autocomplete="email" required></label></div>
+        <div class="form-row"><label for="occasion">What's the occasion? <span>*</span><select id="occasion" name="occasion" required><option value="" disabled selected>Choose one</option><option>Birthday</option><option>Wedding or engagement</option><option>Baby shower</option><option>Just because</option><option>Other celebration</option></select></label><label for="date">When do you need it?<input id="date" name="date" type="date"></label></div>
+        <label for="details">Tell us a little more <span>*</span><textarea id="details" name="details" rows="4" placeholder="What are you dreaming up? Rough guest count, flavors, colors—anything helps." required></textarea></label>
+        <button class="button button-dark form-submit" type="submit">Send your inquiry <span aria-hidden="true">↗</span></button>
+        <p class="form-small">We'll use your details only to follow up about your inquiry.</p>
+      </form>
+    </section>
+
+    <section class="faq-section section-pad" id="faq"><div class="faq-title"><p class="eyebrow">THE PRACTICAL BITS</p><h2>Good to <em>know.</em></h2></div><div class="faq-list">
+      <details><summary>How far ahead should I reach out?<span aria-hidden="true">+</span></summary><p>As early as you can, especially for larger celebrations. Share your date in the form and we'll let you know what's possible.</p></details>
+      <details><summary>Can I request a custom design or flavor?<span aria-hidden="true">+</span></summary><p>Absolutely. Include your ideas and inspiration in your inquiry. We can talk through the details together.</p></details>
+      <details><summary>Does sending an inquiry place an order?<span aria-hidden="true">+</span></summary><p>No—it's just the first conversation. We'll follow up to confirm availability and details before anything is booked.</p></details>
+    </div></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">S</span><span>sweet<span class="brand-light">haus</span><small>BAKED WITH A LITTLE JOY</small></span></a><p>Made for sharing. Remember to save yourself a bite.</p><a class="back-top" href="#home">BACK TO THE TOP ↑</a><div class="footer-bottom"><span>© <span id="year"></span> SweetHaus Treats</span><span>SMALL BATCHES. FULL HEARTS.</span></div></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
